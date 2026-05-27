@@ -1,0 +1,11 @@
+numpy<2.0.0
+requests
+pandas
+scikit-learn
+tldextract
+networkx
+fasttext
+rapidfuzz
+tldextract
+streamlit
+matplotlib
